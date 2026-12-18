@@ -1,7 +1,5 @@
 # Hi, I'm Vivek 👋
 
-### Final-Year BCA Student | Aspiring Software Tester | QA & Test Automation
-
 Final-year BCA student at CSJMU, Kanpur, with hands-on experience in **Software Testing, Quality Assurance and Test Automation**. Passionate about identifying defects, validating application behavior and improving software reliability.
 
 ## 🧪 Technical Skills
@@ -46,7 +44,7 @@ Hands-on experience with **Kiro, Claude and OpenAI Codex** for specification-dri
 
 Developed for BOB Hacks'26 using React, Vite, Tailwind CSS and Vercel.
 
-- Used Kiro for specification-driven development
+- Used Claude, Codex for specification-driven development
 - Translated requirements into implementation tasks and reviewed AI-generated code
 - Implemented university service guidance, request management and ticket tracking
 
