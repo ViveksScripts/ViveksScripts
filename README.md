@@ -2,104 +2,61 @@
 
 ### Final-Year BCA Student | Aspiring Software Tester | QA & Test Automation
 
-I'm a final-year BCA student at CSJMU, Kanpur, with hands-on experience in **Software Testing, Quality Assurance, and Test Automation**.
+Final-year BCA student at CSJMU, Kanpur, with hands-on experience in **Software Testing, Quality Assurance and Test Automation**. Passionate about identifying defects, validating application behavior and improving software reliability.
 
-I enjoy testing web applications, exploring user scenarios, identifying defects, and improving software reliability through structured testing and clear documentation.
+## 🧪 Technical Skills
 
-## 🧪 What I Work With
-
-- Manual test case and test scenario design
-- Functional, UI, regression, smoke, sanity and exploratory testing
-- Positive and negative testing
-- Bug reporting and defect documentation
-- API testing with Postman
-- SQL/MySQL for database validation
-- Jira for defect tracking
-- Chrome DevTools for web testing
-- Selenium WebDriver with Python — beginner level
-- Git, GitHub and GitHub Actions
-- Agile/Scrum
+- **Testing:** Manual, Functional, UI, Regression, Smoke, Sanity, Exploratory, Responsive and Positive/Negative Testing
+- **QA Documentation:** Test Cases, Test Scenarios, Bug Reporting, Severity and Priority
+- **API & Database:** Postman, REST APIs, HTTP Status Codes, JSON, SQL, MySQL
+- **Automation:** Selenium WebDriver with Python (Beginner), Locators, Assertions, Explicit Waits
+- **Tools:** Jira, Chrome DevTools, Git, GitHub, GitHub Actions, VS Code
+- **Programming:** Python, C++, HTML, CSS, JavaScript
+- **Process:** SDLC, STLC, Agile, Scrum, Defect Lifecycle
 
 ## 🚀 QA Projects
 
 ### 🌦️ WeatherSphere — Weather & Air Quality Dashboard
 
-Responsive weather dashboard with API integration, interactive maps, weather forecasts and air quality information.
-
-**QA work:**
+Responsive weather dashboard featuring API integration, interactive maps and weather analytics.
 
 - Performed functional, UI, responsive and API testing
-- Tested location permissions, input validation, map failures and error recovery
 - Executed 22 automated regression checks
-- Documented defects with reproduction steps and supporting evidence
-- Performed browser and performance checks using Chrome DevTools
+- Validated input handling, location permissions, map failures and error recovery
+- Documented defects and performed browser and performance checks
 
 🔗 [Repository](https://github.com/ViveksScripts/WeatherSphere) | [QA Report](https://github.com/ViveksScripts/WeatherSphere/blob/main/QA.md) | [Live Demo](https://viveksscripts.github.io/WeatherSphere/)
 
 ### 🎓 Campus Assistance — Manual & Automation Testing
 
-A software testing project covering university service workflows, support requests, ticket tracking and assistant functionality.
+QA project covering university services, support requests and ticket tracking.
 
-**QA work:**
-
-- Designed and executed 29 manual test cases
-- 28 Passed | 1 Failed
-- Automated 7 test scenarios across 5 Python scripts using Selenium WebDriver
-- 6 Passed | 1 Failed in automation
-- Documented reproducible defects with severity and priority
-- Maintained test cases, execution reports and screenshot evidence
-- Configured automated test execution using GitHub Actions
+- **Manual Testing:** 29 test cases — 28 Passed, 1 Failed
+- **Automation:** 7 Selenium tests across 5 Python scripts — 6 Passed, 1 Failed
+- Maintained test cases, defect reports and screenshot evidence
+- Automated test execution using GitHub Actions
 
 🔗 [Repository](https://github.com/ViveksScripts/Campus-Assistance-Manual-QA-Testing) | [Test Evidence](https://github.com/ViveksScripts/Campus-Assistance-Manual-QA-Testing/tree/main/Evidence)
 
 ## 🤖 Agentic AI & Software Development
 
-Experienced in using AI-powered development tools to support software development, testing, debugging and documentation workflows.
+Hands-on experience with **Kiro, Claude and OpenAI Codex** for specification-driven development, AI-assisted testing, code generation, debugging, prompt engineering and code review.
 
-- Worked with **Kiro, Claude and OpenAI Codex**
-- Specification-driven development and task decomposition
-- AI-assisted code generation, debugging and code review
-- AI-assisted test case design and test automation
-- Prompt engineering and validation of AI-generated outputs
 ### CSJMU Sahayak — Smart Student Help Desk
 
-A web application developed for BOB Hacks'26 using React, Vite, Tailwind CSS and Vercel.
+Developed for BOB Hacks'26 using React, Vite, Tailwind CSS and Vercel.
 
-- Used Kiro, an agentic IDE, for specification-driven development
-- Authored requirements, design specifications and task breakdowns
-- Reviewed AI-generated code and validated application functionality
+- Used Kiro for specification-driven development
+- Translated requirements into implementation tasks and reviewed AI-generated code
 - Implemented university service guidance, request management and ticket tracking
 
 🔗 [Repository](https://github.com/ViveksScripts/HelpDesk) | [Live Demo](https://campusassistance.vercel.app/)
 
-## 🛠️ Technical Skills
-
-**Testing:** Manual Testing, Functional Testing, UI Testing, Regression, Smoke, Sanity, Exploratory Testing, Bug Reporting
-
-**API & Database:** Postman, REST APIs, HTTP Status Codes, JSON, SQL, MySQL
-
-**Automation:** Selenium WebDriver, Python, Locators, Assertions, Explicit Waits
-
-**Tools:** Jira, Chrome DevTools, Git, GitHub, GitHub Actions, VS Code, Kiro
-
-**Programming:** Python, C++, SQL, HTML, CSS, JavaScript
-
-**Process:** SDLC, STLC, Agile, Scrum, Defect Lifecycle
-
-**Soft Skills:** Analytical Thinking, Attention to Detail, Problem Solving, Team Collaboration
-
 ## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)**  
-Chhatrapati Shahu Ji Maharaj University (CSJMU), Kanpur  
-2024–2027 | CGPA: 8.41/10
+CSJMU, Kanpur | 2024–2027 | CGPA: 8.41/10
 
 ## 📫 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/vivek-kumar-328861290/)
-- [GitHub](https://github.com/ViveksScripts)
-- [Email](mailto:imailvivek2005@gmail.com)
-
----
-
-**Open to Software Testing and Quality Assurance internship opportunities.**
+[LinkedIn](https://www.linkedin.com/in/vivek-kumar-328861290/) · [GitHub](https://github.com/ViveksScripts) · [Email](mailto:imailvivek2005@gmail.com)
